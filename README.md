@@ -1,4 +1,9 @@
-# 3D 产品展示平台
+# 🌌 3D 产品展示平台
+
+![科幻感3D产品展示界面](https://img.shields.io/badge/3D-科幻感界面-blue)
+![Three.js](https://img.shields.io/badge/Three.js-r150-brightgreen)
+![赛博朋克](https://img.shields.io/badge/风格-赛博朋克-ff69b4)
+![交互式](https://img.shields.io/badge/特性-交互式-yellow)
 
 🌐 **官网**：[www.cataloglist.cn](https://www.cataloglist.cn)
 
